@@ -1,0 +1,145 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+
+:root{
+    --color-primario:#000000;
+    --color-secundario:#f6f6f6;
+    --color-terciario:#22D4FD;
+    --color-destaque: #272727;
+
+    --fuente-Bebas:"Bebas Neue", sans-serif;
+    --fuente-Marry:"Merriweather", serif;
+    --fuente-foot:"Bitcount", system-ui;
+}
+
+*{
+
+    padding: 0;
+    margin: 0;
+}
+
+
+body {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    box-sizing: border-box;
+}
+.header{
+    padding: 2% 0% 0% 15%;
+
+}
+.header__menu{
+    display: flex;
+    gap: 80px;
+
+}
+.header__menu__link{
+    font-family: var(--fuente-Bebas);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-terciario);
+    text-decoration: none;
+}
+
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 15%;
+    gap: 82px;
+    
+}
+.presentacion__box{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.presentacion__titulo{
+    font-size: 2.25rem;
+    font-family: var(--fuente-Bebas);
+}
+.Titulo-destaque{
+    color: var(--color-terciario);
+}
+.presentacion__texto{
+    font-size: 1.5rem;
+     font-family: var(--fuente-Marry);
+}
+.presentacion__enlaces{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+.presentacion__enlaces__titulo{
+    font-family: var(--fuente-Bebas);
+    font-size: 1.5rem;
+    font-weight: 400;
+
+}
+.presentacion__enlaces__box{
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;
+    font-family: var(--fuente-Bebas);
+    font-size: 1.5rem; 
+    font-weight: 600px;
+    text-decoration: none;
+    color: var(--color-terciario);
+    border: 2px solid var(--color-terciario);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.presentacion__enlaces__box:hover{
+    background-color: var(--color-destaque);
+}
+.imagen__perfil{
+    border-radius: 30px;
+    width: 50%;
+}
+.footer__pres{
+
+    background-color: var(--color-terciario);
+    padding: 22px;
+    color: var(--color-primario);
+    text-align: center;
+    font-family: var(--fuente-foot);
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+.footer__enlace{
+    text-decoration: none;
+    color: var(--color-secundario);
+}
+.footer__enlace:hover{
+    color: rgba(4, 193, 17, 0.874);
+}
+
+/* movil code */ 
+
+@media (max-width: 1200px){
+    
+    
+    .header{
+        padding: 10%;
+    }
+    .header__menu{
+        justify-content: center;
+    }
+
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+    .presentacion__box{
+        width: auto;
+    }
+    
+}
+
